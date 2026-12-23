@@ -1,0 +1,29 @@
+{
+  "name": "jin-yi-you",
+  "private": true,
+  "version": "1.0.2",
+  "description": "晋艺游 · 点开「晋」字，玩转山西非遗 | 38 mini-games about the living heritage of Shanxi, China",
+  "homepage": "https://sylvia-zhuojia.github.io/jinyiyou/",
+  "repository": "github:Sylvia-zhuojia/jinyiyou",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/check-all.mjs",
+    "check": "node tests/questions.mjs && node tests/atlas-sheet.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ma-shan-zheng": "^5.3.2",
+    "@fontsource/noto-serif-sc": "^5.3.2",
+    "lucide": "0.542.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0",
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4",
+    "vite": "^7.3.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

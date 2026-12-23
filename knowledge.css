@@ -1,0 +1,14 @@
+#app:has(.jy-fact){display:flex;flex-direction:column}
+#app .jy-nav,#app .jy-guide{flex-shrink:0}
+#app:has(.jy-fact) #stage{height:auto;flex:1;min-height:0}
+.jy-fact{display:flex;align-items:center;justify-content:center;gap:14px;padding:8px 16px max(env(safe-area-inset-bottom),8px);background:#fffbf0;color:#264942;border-top:1px solid #83734847;min-height:43px;font-size:15px;text-align:left;line-height:1.5;flex-shrink:0}
+.jy-fact strong{display:flex;align-items:center;gap:6px;color:#953726;font-family:var(--serif);white-space:nowrap}
+.jy-fact svg{flex:none}
+.jy-reading{border-top:1px solid #a3845738;font-size:14px;line-height:1.7;padding:12px 0 0;margin:12px 0}
+.jy-source{display:flex;gap:5px;color:#1b625b;line-height:1.65;margin-top:5px}
+.jy-source svg{flex:none}
+.heritage-record{display:grid;gap:3px;text-align:left;margin:12px 0;padding:10px 0;border-block:1px solid #a58a523e;color:#493e30;line-height:1.6;font-size:14px;overflow-wrap:anywhere}
+.heritage-record b{color:var(--dye,#215e52)}
+.future-note .heritage-record span:first-of-type{display:none}
+@media(max-width:720px){.jy-fact{gap:8px;padding-inline:10px;height:58px;font-size:13px}.jy-fact strong{font-size:12px;display:inline-block;width:2em;white-space:normal;flex:none}.jy-fact strong svg{display:none}.jy-fact span{flex:1}}
+@media(max-height:510px){.jy-fact{min-height:29px;font-size:12px;padding-block:4px;height:auto}}

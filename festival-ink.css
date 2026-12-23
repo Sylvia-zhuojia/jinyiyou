@@ -1,0 +1,39 @@
+.ci.ink-atelier{background-color:#e4ece3;background-image:repeating-linear-gradient(87deg,#35505004 0 1px,transparent 2px 6px),linear-gradient(137deg,#eff1e8 18%,#cadfd6)}
+.ink-atelier .ci-stage{top:6px;bottom:132px}
+.ink-atelier .ci-note{margin:0 auto 7px;font-size:14px;min-height:23px}
+.ink-atelier .ci-bar{margin-top:11px}
+.ink-atelier .ink-progress{display:flex;align-items:center;justify-content:center;font-size:14px;gap:10px;font-variant-numeric:tabular-nums}
+.ink-progress b{color:#8c3b26}
+.ink-progress i{display:block;width:112px;height:6px;background:#164e391c;overflow:hidden;border-radius:8px}
+.ink-progress em{display:block;height:100%;background:#376b5b}
+.ink-atelier .ink-gauge{position:relative;width:173px;height:16px;margin:0 12px;border-radius:6px;background:#ab8464}
+.ink-gauge span{position:absolute;top:0;bottom:0;background:#277765}
+.ink-gauge span.steady{background:#0e5137}
+.ink-gauge i{position:absolute;background:#f9f6d8;box-shadow:0 0 0 1px #3f2914;top:-4px;bottom:-4px;width:6px;border-radius:3px;transform:translateX(-50%)}
+.ink-atelier [data-op=stoke]{touch-action:none;-webkit-touch-callout:none;min-width:96px}
+.ink-atelier .ink-swatch:before{content:"";width:23px;height:23px;display:block;background:var(--sample);border-radius:50%;box-shadow:inset 0 -3px 4px #2a180c30}
+@container(max-width:860px){
+  .ink-atelier .ci-stage{top:63px;bottom:130px}
+  .ink-atelier .ci-dock{bottom:calc(15px + env(safe-area-inset-bottom))}
+  .ink-atelier .ci-note{font-size:13px;margin-bottom:3px}
+  .ink-atelier .ci-bar{margin-top:7px}
+}
+@container(max-width:470px){
+  .ink-atelier .ci-bar button.ink-swatch{padding:0 6px;font-size:12px;gap:4px}
+  .ink-atelier .ink-swatch:before{width:18px;height:18px}
+}
+@container(max-width:340px){
+  .ink-atelier .ci-bar button.ink-swatch{padding:0 4px}
+  .ink-atelier .ink-swatch:before{width:16px;height:16px}
+  .ink-atelier .ink-gauge{width:146px}
+}
+@container(max-height:545px){
+  .ink-atelier .ci-stage{top:56px;bottom:113px}
+  .ink-atelier .ci-dock{bottom:8px}
+  .ink-atelier .ci-note{font-size:12px;margin:0 auto}
+  .ink-atelier .ci-bar{margin-top:4px}
+  .ink-atelier .ci-bar button{min-height:39px}
+}
+@container(max-height:485px) and (min-width:601px){
+  .ink-atelier .ci-stage{top:0;bottom:105px}
+}

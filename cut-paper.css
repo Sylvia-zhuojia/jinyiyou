@@ -1,0 +1,35 @@
+.cut-paper{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto auto;grid-template-columns:1fr;align-items:center;justify-items:center;background:radial-gradient(ellipse at center,#fffdf1,#eddac5);color:#393929;position:relative}
+.cut-paper header{position:absolute;top:5%;left:5%;pointer-events:none}
+.cut-paper h2{margin:6px 0;font:36px var(--brush);color:#80372b}
+.cut-paper small{font:14px var(--serif)}
+.cut-paper output{font-size:15px}
+.cut-work{width:100%;height:100%;display:grid;place-items:center;container-type:size}
+.cut-work canvas{display:block;width:min(95cqh,95cqw);touch-action:none;cursor:crosshair;filter:drop-shadow(1px 5px 5px #652d2355)}
+.cut-sample{position:absolute;top:6%;right:4%;margin:0;text-align:center;font:15px var(--serif)}
+.cut-sample canvas{display:block;width:clamp(110px,15vw,200px);margin:0 auto 6px}
+.cut-paper footer{text-align:center;align-self:end;z-index:1}
+.cut-paper p{font:16px var(--serif);margin:5px 0 14px}
+.cut-paper footer>div,.cut-paper button{display:flex;align-items:center;justify-content:center;gap:8px}
+.cut-paper button{border-radius:5px;border:1px solid #aa8d60;background:#fffcef;min-height:44px;padding:0 13px}
+.cut-paper button[aria-pressed=true]{color:white;background:#185251}
+.cut-paper button:disabled{opacity:.5}
+.cut-paper .cut-mode{pointer-events:auto;padding:0 9px;margin-top:6px;min-height:34px;font-size:14px;gap:5px}
+.cut-paper .cut-mode[hidden]{display:none}
+.cut-paper i{background:#bd4152;border-radius:50%;width:14px;height:14px;border:1px solid #fff7df}
+.cut-paper [data-cut="3"] i{background:#087b7c}
+.cut-paper aside{margin:14px auto max(12px,env(safe-area-inset-bottom));font-size:14px}
+@media(max-aspect-ratio:13/12){
+ .cut-paper{padding-top:150px}
+ .cut-paper header,.cut-sample{top:12px}
+ .cut-sample canvas{width:100px}
+ .cut-paper header{top:22px;left:9%}
+}
+@media(max-width:590px){
+ .cut-paper footer>div,.cut-paper button{gap:4px}
+ .cut-paper button{font-size:13px;padding:0 6px}
+ .cut-paper h2{font-size:28px}
+ .cut-paper p{font-size:14px;margin:7px 0}
+ .cut-paper aside{font-size:12px}
+}
+@media(max-width:365px){.cut-paper button{padding:0 5px}.cut-paper button[data-cut="0"] svg,.cut-paper button[data-cut="1"] svg{display:none}}
+@media(max-height:490px){.cut-paper aside{display:none}.cut-paper footer{padding-bottom:6px}.cut-paper p{font-size:14px;margin:4px 0}.cut-paper h2{font-size:24px}.cut-sample canvas{width:86px}}

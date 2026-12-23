@@ -1,0 +1,40 @@
+.level-proof,.level-row{display:flex;align-items:center;gap:14px;padding:10px 0}
+.level-proof .jy-seal{width:124px;flex-shrink:0}
+.level-proof strong,.level-proof small,.level-row strong{display:block;font-family:var(--serif)}
+.level-proof strong{font-size:18px;margin-bottom:9px}
+.level-actions{flex-wrap:wrap;gap:6px}
+.postcard{display:block;object-fit:contain;width:100%;max-height:60dvh;margin-top:10px}
+.postcard-link{width:100%;color:var(--ink);background:#e0eee2}
+.postcard-link svg:last-child{margin-left:auto}
+@media(max-width:380px){
+  #sheet:has(.level-proof,.level-row,.postcard){padding:14px}
+  #sheet .jy-title h2{font-size:22px;text-wrap:balance}
+  .level-proof .jy-seal{width:96px}
+}
+.level-actions .jy-tool{font-size:14px;padding:0 8px}
+.level-row{width:100%;border-bottom:1px solid #c4a98075;text-align:left;font-size:14px;line-height:1.6}
+.level-row.here{background:#d4e8d544}
+.level-row strong{font-size:16px}
+.level-row .jy-seal{width:80px;flex:none}
+.level-row svg:last-child:not(.jy-seal svg){margin-left:auto;flex:none}
+.row-art,.row-art img{width:46px;height:46px;object-fit:contain}
+.jy-nav h1{overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 640px)}
+.jy-nav [data-ui=levels]{font-size:15px;padding:0 6px}
+.jy-nav h1{text-wrap:balance}
+@media(max-width:950px){.jy-nav [data-ui=story] span{display:none}.jy-nav h1{max-width:calc(100% - 410px)}}
+@media(max-width:720px){
+.jy-nav h1{position:static;transform:none;max-width:100%;flex:1;text-align:center;font:normal 20px var(--brush)}
+.jy-nav [data-ui=levels]{font-size:13px;padding:0;gap:1px}
+.jy-nav [data-ui=levels] svg{width:16px}
+.jy-nav [data-ui=lesson]{font-size:0;gap:0}
+.jy-nav .jy-tool{min-width:35px}
+}
+@media(max-width:395px){.jy-nav h1{font-size:17px}.jy-nav [data-ui=levels] svg{display:none}.jy-nav h1{max-height:46px;white-space:normal}}
+@media(max-width:340px){.jy-nav .jy-tool{min-width:31px}.jy-nav h1{font-size:15px}}
+
+@media(max-width:440px){
+  .scope{gap:6px}.scope button{font-size:14px;padding-inline:4px}
+  .jy-nav h1.long-title{font-size:16px;line-height:1.22;white-space:normal}
+  .jy-nav h1{padding-inline:4px}
+}
+@media(max-width:348px){.jy-nav h1.long-title{font-size:14px}.jy-nav [data-ui=lesson]{font-size:0}}

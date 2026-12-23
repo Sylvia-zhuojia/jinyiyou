@@ -1,0 +1,8 @@
+@import './first-stage.css';
+.fs-game.ht-stage{background:linear-gradient(#edcfac,#fff1d5 36%,#fff7e5 75%,#e6c8a3)}
+.fs-game.ht-stage[data-id=lion]{background:linear-gradient(#c5e0da,#fdf6d6 62%,#f9dab1)}
+.ht-stage header small{color:#703721}
+.ht-stage .fs-help output{color:#8a261d}
+.ht-stage .fs-help output.is-ready{color:#09684a}
+.ht-stage .fs-meter{white-space:nowrap}
+@container(max-width:390px){.ht-stage .fs-help strong{font-size:15px}.ht-stage .fs-meter b{font-size:13px}}

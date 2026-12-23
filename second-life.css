@@ -1,0 +1,10 @@
+@import './first-life.css';
+.sl-life{background:#f1e2bb}
+.sl-life .fl-head{top:clamp(9px,3.2cqh,36px)}
+.sl-life .fl-foot{bottom:clamp(9px,3cqh,30px)}
+.sl-life .fl-head output{min-width:80px}
+.sl-life .fl-head output::after{content:"";display:block;height:7px;margin-top:3px;background:linear-gradient(to right,#ad3f22 var(--filled),#f3ddb2 var(--filled));border:1px solid #8b4c31;box-shadow:inset 0 1px 0 #fff8db9c}
+@container (max-height:470px){
+  .sl-life .fl-head{top:6px}
+  .sl-life .fl-foot{bottom:4px}
+}

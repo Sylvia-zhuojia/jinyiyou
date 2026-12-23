@@ -1,0 +1,53 @@
+.glaze-school{height:100%;container-type:size;background:radial-gradient(ellipse at 50% 43%,#477e79,#23514f 57%,#153535);color:#fff8e5;user-select:none;-webkit-user-select:none}
+.glaze-layout{display:grid;max-width:920px;height:100%;margin:auto;grid-template-rows:auto auto minmax(0,1fr) 57px auto;gap:6px;text-align:center;padding:14px 15px 8px}
+.glaze-layout header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:1px solid #ebd8995e;padding:5px 0 10px}
+.glaze-layout h2{font:700 27px/1.2 var(--serif);margin:0}
+.glaze-layout header small{text-align:left;color:#ffe5a4;font-size:14px}
+.glaze-layout output{justify-self:end;font-variant-numeric:tabular-nums;color:#fff2c3}
+.glaze-layout .glaze-goal{margin:0;font-size:17px;line-height:1.5}
+.glaze-tip{height:2.9em;display:grid;place-items:center;font-size:16px;line-height:1.42;color:#ffe4a1}
+.glaze-tip.bad{color:#ffd3b4;font-weight:700}
+.glaze-studio{container-type:size;display:grid;place-items:center;min-height:0;min-width:0}
+.glaze-work{width:min(100cqw,100cqh);aspect-ratio:1;position:relative;touch-action:none;isolation:isolate;cursor:crosshair}
+.glaze-work canvas,.glaze-points{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.glaze-work canvas{filter:drop-shadow(4px 13px 10px #10261d80)}
+.glaze-points{pointer-events:none}
+.glaze-points button{pointer-events:auto}
+.glaze-work:before{content:'';position:absolute;inset:5%;border-radius:50%;opacity:0;box-shadow:0 0 54px 12px #ff8f28,0 0 15px 6px #fff3b2;transition:opacity .2s}
+.glaze-work.in-fire:before{opacity:var(--warm,.89)}
+.glaze-work.in-fire canvas{filter:sepia(.24) saturate(1.3)}
+.glaze-points button{position:absolute;transform:translate(-50%,-50%);width:clamp(29px,11%,58px);height:auto;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;padding:0;touch-action:none;cursor:crosshair}
+.glaze-points button:empty:before{content:'';width:42%;aspect-ratio:1;box-shadow:0 0 0 2px #975318,0 0 0 6px #dc802450;background:#ffc14d;border:2px solid #fffaeb;border-radius:50%}
+.glaze-school[data-level="1"] .glaze-points button:empty:before{background:#895434;box-shadow:0 0 0 2px #9f5e21}
+.glaze-points i{width:25px;height:25px;font-size:13px;line-height:23px;border-radius:50%;background:#fffdfa;color:var(--pigment);border:1px solid currentColor;font-style:normal;font-weight:750}
+.glaze-tools{display:flex;justify-content:center;gap:10px;align-items:center}
+.glaze-tools button{padding:8px 14px;min-height:42px;display:flex;align-items:center;gap:6px;color:#28443e;border-radius:5px;background:#faf4e0;border:2px solid transparent;cursor:pointer;font-size:16px}
+.glaze-tools button[aria-pressed=true]{box-shadow:0 0 0 2px #2c4642,0 0 0 4px #ffcd71}
+.glaze-tools button i{width:20px;height:20px;border-radius:50%;background:var(--pigment);box-shadow:0 0 3px #0007 inset}
+.glaze-layout :focus-visible{outline:3px solid #efc45b;outline-offset:2px}
+.glaze-heat{width:min(96%,480px);position:relative}
+.glaze-heat>div{position:relative;background:linear-gradient(90deg,#579ea4 43%,#cff6bb 43% 57%,#d49568 57%);height:10px;border-radius:4px}
+.glaze-heat>div:after{position:absolute;content:'';left:0;top:100%;height:3px;background:#fff7aa;width:var(--held)}
+.glaze-heat i{position:absolute;height:19px;width:7px;background:#193936;border:2px solid white;border-radius:3px;top:-4px;transform:translateX(-50%)}
+.glaze-heat b{position:absolute;left:50%;bottom:100%;font-size:12px;transform:translateX(-50%);white-space:nowrap;margin-bottom:6px}
+.glaze-heat input{display:block;width:100%;height:32px;margin:0;accent-color:#ffcd80;touch-action:none}
+@container (max-width:560px) or (max-height:420px){
+.glaze-layout{padding:7px 9px 4px;gap:4px}
+.glaze-layout h2{font-size:21px}
+.glaze-layout header small{font-size:12px}
+.glaze-layout header{padding:4px 0 7px}
+.glaze-layout .glaze-goal,.glaze-tip,.glaze-tools button{font-size:14px}
+.glaze-tools button{padding:5px 12px}
+.glaze-points i{width:21px;height:21px;font-size:11px;line-height:19px}
+}
+@container (max-height:345px) and (min-width:470px){
+.glaze-layout{grid-template-columns:1fr 185px;grid-template-rows:1fr auto 66px 1fr;column-gap:8px}
+.glaze-studio{grid-area:1/1/5/2}
+.glaze-layout header{display:flex;justify-content:end;flex-direction:column;border:0;gap:1px}
+.glaze-tip{align-self:center}
+.glaze-tools{gap:6px}
+.glaze-tools button{padding:4px 6px;min-height:36px;gap:3px;font-size:13px}
+.glaze-tools button i{width:10px;height:10px}
+.glaze-heat{margin-top:21px}
+.glaze-points i{width:18px;height:18px;line-height:16px}
+}

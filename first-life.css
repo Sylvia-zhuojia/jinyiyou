@@ -1,0 +1,39 @@
+.fl-game{position:absolute;inset:0;overflow:hidden;container-type:size;user-select:none;-webkit-user-select:none;color:#11443f;background:#e6eee1;isolation:isolate}
+.fl-game canvas{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-3px;-webkit-tap-highlight-color:transparent}
+.fl-game canvas:active{cursor:grabbing}
+.fl-game .fl-head,.fl-game .fl-foot{position:absolute;pointer-events:none;left:50%;transform:translateX(-50%);width:min(92%,680px);display:flex;align-items:center;justify-content:center}
+.fl-game .fl-head{top:clamp(10px,4cqh,40px);gap:12px}
+.fl-head img,.fl-head>svg{display:block;width:78px;height:78px;object-fit:contain;filter:drop-shadow(0 3px 2px #53340926)}
+.fl-head strong{display:block;font:normal 38px/1.15 var(--brush);color:#833521}
+.fl-head small{font:600 14px/1.8 var(--serif)}
+.fl-head div{flex:1}
+.fl-head output{text-align:center;font:700 19px/1.5 var(--serif);color:#714125}
+.fl-head output span{display:flex;gap:6px;margin-top:4px;padding:0 4px}
+.fl-head i{display:block;width:10px;height:10px;transform:rotate(45deg);border:1px solid #805435;background:#fff6d6}
+.fl-head i.on{background:#c84521;border-color:#963717}
+.fl-game .fl-foot{bottom:clamp(12px,4cqh,36px);flex-direction:column;gap:8px;color:#fff5d4;text-align:center;text-shadow:0 1px 2px #281308}
+.fl-foot b{font:600 18px/1.45 var(--serif)}
+.fl-foot span{font-size:15px;line-height:1.45;color:#ffda95}
+.fl-foot span.warn{color:#ffcdaf}
+.fl-night .fl-head,.fl-night .fl-head strong,.fl-night .fl-head output{color:#ffedc1}
+.fl-night .fl-head i{border-color:#fece8f;background:transparent}
+.fl-night .fl-head i.on{background:#ffd85f}
+@container(max-width:500px){
+  .fl-game .fl-head{gap:6px}
+  .fl-head img,.fl-head>svg{width:52px;height:52px}
+  .fl-head strong{font-size:29px}
+  .fl-head small,.fl-foot span{font-size:13px}
+  .fl-foot b{font-size:16px}
+  .fl-head output{font-size:16px}
+  .fl-head output span{gap:5px}
+  .fl-head i{height:8px;width:8px}
+}
+@container(max-height:465px){
+  .fl-game .fl-head{top:6px;gap:6px;width:min(96%,520px)}
+  .fl-head img,.fl-head>svg{width:38px;height:38px}
+  .fl-head strong{font-size:22px}
+  .fl-head small{font-size:12px;line-height:1.2}
+  .fl-game .fl-foot{bottom:5px;gap:1px}
+  .fl-foot b{font-size:14px}
+  .fl-foot span,.fl-head output{font-size:12px}
+}

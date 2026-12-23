@@ -1,0 +1,56 @@
+.blockprint{height:100%;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(340px,1fr);grid-template-rows:minmax(0,1fr);background:#f6f2e7;color:#163f3e;overflow:hidden;isolation:isolate}
+.bp-desk{display:grid;place-items:center;min-width:0;container-type:size;overflow:hidden;background-color:#a9cbc2;background-image:repeating-linear-gradient(0deg,transparent 0 4px,#40625608 4px 5px),repeating-linear-gradient(88deg,transparent 0 8px,#efffef15 8px 9px);box-shadow:inset -4px 1px 40px #24514328}
+.bp-frame{width:min(99cqw,87cqh);aspect-ratio:46/52}
+.bp-frame canvas{touch-action:none;user-select:none;width:100%;height:100%;display:block;cursor:grab}
+.bp-frame canvas:active{cursor:grabbing}
+.blockprint[data-phase=rub] canvas{cursor:crosshair}
+.bp-tools{display:flex;flex-direction:column;justify-content:center;align-self:center;justify-self:center;width:min(85%,385px);gap:19px}
+.bp-tools h2{font:normal 44px/1.3 var(--brush);margin:5px 0}
+.bp-tools header small{font:700 15px var(--serif)}
+.bp-trail{display:flex;gap:8px;font-size:15px;white-space:nowrap}
+.bp-trail span{flex:1;display:flex;gap:4px;align-items:center;justify-content:center;padding:8px 0;border-bottom:3px solid #d7cbb0;color:#766b51}
+.bp-trail span.on{color:#a04d28;border-color:#ad4b28;font-weight:700}
+.bp-trail span.ok{color:#156353;border-color:#156353}
+.bp-guide strong,.bp-guide output{display:block}
+.bp-guide strong{font:700 19px/1.5 var(--serif)}
+.bp-guide output{font:600 16px/1.6 sans-serif;color:#974025;margin-top:5px;font-variant-numeric:tabular-nums}
+.blockprint[data-ready=true] output{color:#176455}
+.bp-arrows,.bp-actions{display:flex;gap:9px}
+.bp-arrows[hidden],.bp-meter{display:none}
+.blockprint[data-lesson="1"]:is([data-phase=rub],[data-phase=press]) .bp-meter{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;height:49px}
+.bp-meter i{background:#e2cba1}
+.bp-meter i.done{background:#287362}
+.bp-tools button{display:grid;place-items:center;height:49px;flex:1;border:1px solid #a79370;color:#1d4c44;background:#fffdf4;border-radius:5px;box-shadow:0 2px 0 #c7b896}
+.bp-tools button:not([data-press=print]):hover{background:#eee7d2}
+.bp-tools button:active{transform:translateY(2px);box-shadow:none}
+.bp-tools [data-press=print]{color:#fff;display:flex;justify-content:center;gap:7px;background:#315852;font:700 17px var(--serif);border-color:#315852;flex:3}
+.blockprint[data-ready=true] [data-press=print]{background:#116851;box-shadow:0 2px #0f4237}
+.bp-tools [data-press=print]:hover{background:#244c44}
+.bp-tools aside{border-top:1px solid #a69e797c;color:#525c4e;font-size:15px;line-height:1.8;padding-top:15px}
+@media(max-width:750px) and (min-height:501px),(max-aspect-ratio:4/5){
+ .blockprint{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;position:relative;padding-top:48px}
+ .bp-tools{width:min(92%,480px);gap:9px;text-align:center;padding:0 0 max(12px,env(safe-area-inset-bottom))}
+ .bp-tools header{position:absolute;inset:0 5% auto;height:48px;display:flex;align-items:center;justify-content:space-between}
+ .bp-tools header small{font-size:13px}.bp-tools h2{font-size:25px}
+ .bp-tools aside{display:none}.bp-tools button{height:44px}
+ .bp-guide strong{font-size:16px}.bp-guide output{margin:0;font-size:14px}
+ .bp-trail{font-size:14px;gap:5px}.bp-trail span{padding:6px 0}
+ .blockprint[data-lesson="1"]:is([data-phase=rub],[data-phase=press]) .bp-meter{height:44px}
+}
+@media(min-width:751px) and (max-height:620px){
+ .bp-tools{gap:10px}
+ .bp-tools h2{font-size:30px}
+ .bp-tools aside{font-size:14px;padding-top:8px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .blockprint{grid-template-columns:minmax(0,1fr) minmax(265px,.85fr)}
+ .bp-tools{width:92%;gap:8px}
+ .bp-tools header small,.bp-tools aside{display:none}.bp-tools h2{font-size:23px;margin:0}
+ .bp-guide strong,.bp-guide output{font-size:14px;margin:0}
+ .bp-trail{font-size:13px;gap:4px}
+ .bp-trail span{padding:4px 0}
+ .bp-tools button{height:41px}
+ .blockprint[data-lesson="1"]:is([data-phase=rub],[data-phase=press]) .bp-meter{height:41px}
+}
+.bp-tools header [data-press=style]{font:14px var(--serif);flex:none;min-width:44px;height:36px;float:right}
+.bp-tools header [data-press=style]:disabled{opacity:.5;cursor:default}

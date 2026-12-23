@@ -1,0 +1,94 @@
+#sheet[open]:has(.folio){
+  --gutter:24px;display:grid;grid-template-rows:auto minmax(0,1fr);
+  max-height:min(93dvh,860px);width:min(94vw,500px);padding:0;overflow:hidden;
+  border:1px solid #c9ac78;background:#fffdf5;box-shadow:0 20px 70px #061c2150
+}
+#sheet:has(.folio) .jy-title{padding:6px 8px 6px var(--gutter);border:0}
+#sheet:has(.folio) .jy-title h2{font:700 18px var(--serif)}
+.folio{display:flex;flex-direction:column;min-height:0;overflow:hidden;color:var(--dye);background:#fffdf7}
+.folio>.folio-body,.quiz-scroll,.proof-scroll,.help-scroll,.level-list{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.folio-band,.level-proof{isolation:isolate;position:relative;display:flex;gap:18px;align-items:center;padding:10px var(--gutter);background-color:var(--wash);overflow:hidden;flex:none}
+.folio-band:before,.level-proof:before{content:"";position:absolute;inset:0;background:var(--pattern);opacity:.09;z-index:-1;mask-image:linear-gradient(105deg,black,transparent 65%,#0009)}
+.motif-stage{--pattern:repeating-radial-gradient(ellipse at 50% -100%,transparent 0 16px,currentColor 17px 18px,transparent 19px 22px)}
+.motif-fabric{--pattern:repeating-linear-gradient(45deg,currentColor 0 1px,transparent 1px 6px),repeating-linear-gradient(-45deg,currentColor 0 1px,transparent 1px 6px)}
+.motif-food{--pattern:repeating-radial-gradient(ellipse at 25% 140%,transparent 0 10px,currentColor 11px 12px)}
+.motif-wood{--pattern:repeating-linear-gradient(0deg,currentColor 0 1px,transparent 1px 16px),repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 16px)}
+.motif-music{--pattern:repeating-radial-gradient(circle at 13% 65%,currentColor 0 2px,transparent 2px 18px)}
+.motif-kiln{--pattern:repeating-linear-gradient(60deg,currentColor 0 1px,transparent 2px 11px),repeating-linear-gradient(120deg,currentColor 0 1px,transparent 2px 11px)}
+.motif-paper{--pattern:repeating-conic-gradient(from 15deg at 14% 48%,currentColor 0deg 6deg,transparent 6deg 24deg)}
+.folio-band img{display:block;width:90px;height:90px;object-fit:contain;filter:drop-shadow(1px 4px 3px #1b282233)}
+.folio-band strong{display:block;font:700 22px/1.44 var(--serif);margin-top:4px}
+#sheet .folio small{color:var(--dye);font-weight:600}
+.folio-body,.jy-check{padding:18px var(--gutter) 22px;color:#263b35}
+.folio-body h3,.guide-goal{font:700 18px/1.6 var(--serif);margin:0;color:var(--dye)}
+.folio-body h4{display:flex;align-items:center;gap:7px;margin:10px 0 0;color:var(--dye)}
+.folio-body p,.proof-note,.folio .jy-copy{font-size:15px;line-height:1.8;margin:6px 0 14px}
+.folio-body details{cursor:pointer;color:var(--dye);border-block:1px solid #9d8e713a;padding:12px 0;margin:14px 0}
+.folio-body summary{font-weight:600}
+.folio .jy-source{color:var(--dye);text-decoration:underline;text-underline-offset:3px;line-height:1.8}
+.folio .jy-reading{margin-bottom:0}
+.folio-study{border-left:3px solid var(--dye);padding:8px 12px;background:color-mix(in srgb,var(--dye) 6%,transparent)}
+.folio-study b{font-size:14px;color:var(--dye)}
+.folio-body .folio-study p{font-size:14px;margin:3px 0 0;line-height:1.65}
+.folio .jy-source{min-height:38px;overflow-wrap:anywhere}
+.guide-goal{padding:14px var(--gutter) 0;font-size:16px}
+.folio .guide-plan{margin:8px var(--gutter) 16px}
+.folio .guide-plan li{font-size:15px;line-height:1.6;gap:12px;color:#35453a}
+.folio .guide-plan li.now,.folio .level-row.here{color:var(--dye);background:var(--wash)}
+.folio .guide-plan li.now span{background:var(--dye)}
+.folio .level-row{padding:9px var(--gutter);line-height:1.6}
+.folio .level-row .jy-seal{width:65px}
+.folio .level-row strong{margin-bottom:3px}
+.folio .level-row>svg{flex:none;margin-left:auto}
+.jy-check strong{display:block;font:700 20px/1.6 var(--serif);margin:6px 0 16px}
+.jy-check>button{display:flex;align-items:center;gap:13px;width:100%;text-align:left;font-size:16px;line-height:1.55;min-height:58px;padding:11px 16px;border:1px solid #b6b8a9;border-radius:6px;color:var(--dye);background:white;margin-top:10px}
+.jy-check>button:before{content:'甲';font:700 16px var(--serif);display:grid;place-items:center;border-radius:50%;width:31px;height:31px;flex:none;background:var(--wash);color:var(--dye)}
+.jy-check>button:nth-of-type(2):before{content:'乙'}
+#sheet .jy-check>button:enabled:hover{color:var(--dye);border-color:var(--dye);box-shadow:inset 0 0 0 1px var(--dye)}
+#sheet .jy-check>button[data-choice=no]{color:#9b4130;background:#fbece4;border-color:#d8947f}
+.jy-check p{font-size:15px;line-height:1.65;color:#7d3923;margin:14px 0 0}
+.jy-check p:empty{display:none}
+.proof-scroll>.jy-copy,.proof-scroll>.proof-note{margin:14px var(--gutter);color:#293c36}
+.proof-note b{margin-right:10px;color:var(--dye)}
+.proof-scroll>.jy-preview,.proof-scroll>.postcard-link{display:block;width:calc(100% - 2 * var(--gutter));margin:12px auto;height:auto;max-height:34dvh;border-radius:4px}
+.proof-scroll>.postcard-link{display:flex;color:var(--dye);background:var(--wash);min-height:43px}
+.folio .level-proof{padding-block:14px}
+.stamp-bed{position:relative;isolation:isolate}
+.stamp-bed .jy-seal{width:112px;display:block}
+.proof-marks{display:flex;gap:6px;margin-top:10px}
+.proof-marks i{height:5px;flex:1;border-radius:3px;background:#fffaf0}
+.proof-marks .won{background:var(--dye)}
+.folio>.jy-actions{flex:none;gap:8px;margin:0;padding:12px var(--gutter) max(12px,env(safe-area-inset-bottom));background:#fffdf7;border-top:1px solid #a095782f;flex-wrap:nowrap}
+.folio .jy-actions .jy-tool{border-radius:6px;border:1px solid #aeac96;min-height:44px;gap:6px;flex:1 0 auto;padding:0 9px}
+#sheet .folio .jy-actions .jy-tool:last-child{background:var(--dye);border-color:var(--dye);color:white}
+.jy-nav:has(.resume-check) h1{display:none}
+.jy-nav .resume-check{background:#fff0c3;color:#164138;border:1px solid #f1d29b;height:38px;flex-shrink:0}
+.jy-nav .resume-check:hover{background:#f7dc9e}
+@media(max-width:480px){.jy-nav .resume-check{padding:0 5px;gap:2px;font-size:13px}}
+@media(max-width:375px){.jy-nav .resume-check svg{display:none}}
+body:has(#sheet[open]) .resume-check{display:none}
+@media(max-width:460px){
+ #sheet[open]:has(.folio){--gutter:16px}
+ .folio-band img{width:72px;height:72px}
+ .folio-band{gap:12px}
+ .folio-band strong{font-size:19px}
+ .folio .level-row .jy-seal{width:52px}
+ .folio .level-row{gap:10px}
+ .jy-check strong{font-size:18px}
+ .jy-check>button{font-size:15px;padding:10px;gap:10px}
+ .folio .jy-actions a span{display:none}
+ .folio .jy-actions a{flex:0 0 44px}
+ .folio .jy-actions .jy-tool{font-size:14px;padding:0 6px}
+ .stamp-bed .jy-seal{width:87px}
+}
+@media(max-height:505px){
+ #sheet[open]:has(.folio){--gutter:16px;max-height:96dvh}
+ #sheet:has(.folio) .jy-title{padding-block:0}
+ .folio-band img{height:48px;width:48px}
+ .folio-band strong{font-size:17px;margin-top:0}
+ .folio .jy-actions{padding-block:6px}
+ .stamp-bed .jy-seal{width:70px}
+ .jy-check{padding-block:8px}
+ .jy-check strong{font-size:16px;margin:2px 0 6px}
+ .jy-check button{min-height:44px;padding-block:5px;margin-top:4px}
+}

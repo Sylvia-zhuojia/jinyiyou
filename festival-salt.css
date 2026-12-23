@@ -1,0 +1,35 @@
+.salt-field{
+  display:grid;height:100%;grid-template-rows:auto minmax(0,1fr) auto;gap:7px;
+  padding:16px 9px max(14px,env(safe-area-inset-bottom));justify-items:center;
+  background:repeating-linear-gradient(166deg,#fff2 0 2px,transparent 2px 17px),linear-gradient(#b3dfdc,#e4f2dc 55%,#ffeed6);
+  user-select:none;-webkit-user-select:none;color:#0f4947
+}
+.salt-field header,.salt-read{width:min(100%,650px)}
+.salt-field header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;font:700 16px var(--serif)}
+.salt-field h2{margin:0;font:normal 36px var(--brush)}
+.salt-field header output{font-variant-numeric:tabular-nums;text-align:right;font-size:20px}
+.salt-basin{width:100%;height:100%;min-width:0;min-height:0;container-type:size;display:grid;place-content:center}
+.salt-basin figure{position:relative;width:min(100cqw,123.07cqh);aspect-ratio:640/520;margin:0;filter:drop-shadow(4px 12px 6px #5b351b42)}
+.salt-basin canvas{width:100%;height:100%;position:absolute;inset:0}
+.salt-layer{touch-action:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.salt-read{text-align:center}
+.salt-read div{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px}
+.salt-read strong{display:block;font:700 18px/1.5 var(--serif);text-wrap:balance}
+.salt-read .salt-error{color:#a32a11}
+.salt-read button{flex:0 0 44px;display:grid;place-items:center;height:44px;color:white;background:#17635c;border-radius:5px}
+.salt-read button:disabled{opacity:.44}
+.salt-read p{margin:6px 0 0;padding-top:9px;border-top:1px solid #0f49473b;font:500 15px/1.6 var(--serif);text-wrap:balance}
+@media(max-width:520px){
+  .salt-field h2{font-size:28px}
+  .salt-field header,.salt-read p{font-size:13px}
+  .salt-read strong,.salt-field header output{font-size:16px}
+}
+@media(max-height:526px) and (orientation:landscape){
+  .salt-field{grid-template:1fr 2fr / minmax(0,1fr) min(40%,345px);gap:6px;padding:6px 12px}
+  .salt-basin{grid-area:1 / 1 / 3}
+  .salt-field header{grid-column:2;align-self:end;grid-template-columns:auto 1fr}
+  .salt-field header span{display:none}
+  .salt-field h2{font-size:27px}
+  .salt-read strong{font-size:15px}
+  .salt-read p{font-size:13px}
+}

@@ -1,0 +1,32 @@
+.rv-night{isolation:isolate;position:absolute;inset:0;overflow:hidden;container-type:size;background:#091e2d;color:#fff4cc;user-select:none;-webkit-user-select:none}
+.rv-night canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;-webkit-tap-highlight-color:transparent}
+.rv-night canvas:active{cursor:grabbing}
+.rv-night header,.rv-night footer{pointer-events:none;position:absolute;left:50%;transform:translateX(-50%);width:min(100%,1020px);display:flex;align-items:center;text-shadow:0 1px 5px #061025,0 1px 8px #061025}
+.rv-night header{top:0;justify-content:space-between;padding:20px 24px}
+.rv-night h2{margin:2px 0;font:normal 38px/1 var(--brush)}
+.rv-night small,.rv-night output{color:#ffce7f;font:700 15px/1.45 var(--serif)}
+.rv-night aside{display:flex;gap:8px;align-items:center;font:700 17px var(--serif)}
+.rv-night aside b{margin-right:4px}
+.rv-night aside i{width:12px;height:12px;border:1px solid #fdc980;transform:rotate(45deg)}
+.rv-night aside .lit{background:#ffd971;box-shadow:0 0 9px #ff9c3a}
+.rv-night footer{bottom:0;text-align:center;flex-direction:column;padding:4px 10px max(22px,env(safe-area-inset-bottom));gap:6px}
+.rv-night footer strong{font:700 20px/1.4 var(--serif)}
+.rv-night output{font-size:17px}
+.rv-night footer p{margin:0;font-size:14px;color:#c5ded7}
+@container(max-width:640px){
+ .rv-night header{padding:16px 14px}
+ .rv-night h2{font-size:30px}.rv-night small{font-size:13px}
+ .rv-night aside{font-size:14px;gap:6px}.rv-night aside i{width:9px;height:9px}
+ .rv-night footer{padding-bottom:max(15px,env(safe-area-inset-bottom));gap:5px}
+ .rv-night footer strong{font-size:15px}
+ .rv-night output{font-size:14px}
+ .rv-night footer p{font-size:12px}
+}
+@container(max-height:460px){
+ .rv-night header{padding:7px 12px}
+ .rv-night h2{font-size:23px}.rv-night small{font-size:11px}
+ .rv-night footer{gap:0;padding-bottom:4px}
+ .rv-night footer strong,.rv-night output{font-size:13px}
+ .rv-night footer p{display:none}
+}
+.rv-night .rv-route{pointer-events:auto;cursor:pointer;color:#ffda8f;border:1px solid #ad8d61;background:#162c43;border-radius:5px;padding:4px 8px;min-height:36px;font:14px var(--serif)}

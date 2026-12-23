@@ -1,0 +1,23 @@
+.tower .ci-note{max-width:min(94%,620px);line-height:1.45}
+.tower .ci-goal h2{letter-spacing:0}
+.tower .ci-bar [data-op=measure]{font-variant-numeric:tabular-nums}
+@container (max-width:480px){
+  .tower .ci-bar{gap:5px}
+  .tower .ci-bar button{padding-inline:10px}
+  .tower .ci-bar:has([data-op=gauge]) button{padding-inline:6px;gap:3px;min-width:43px}
+  .tower .ci-bar:has([data-op=gauge]) button svg{width:15px}
+}
+@container (max-width:359px){
+  .tower .ci-bar button{font-size:13px;padding-inline:8px}
+  .tower .ci-bar:has([data-op=gauge]) button svg{display:none}
+}
+@container (max-height:370px) and (min-width:520px){
+  .tower .ci-stage{inset:0 20% 70px}
+  .tower .ci-tools{flex-direction:column}
+  .tower .ci-goal{top:8px;left:8px}
+  .tower .ci-goal h2{font-size:17px}
+  .tower .ci-goal span{font-size:10px}
+  .tower .ci-dock{bottom:6px}
+  .tower .ci-note{font-size:12px;margin-bottom:4px}
+  .tower .ci-bar button{min-height:34px;padding-inline:8px}
+}

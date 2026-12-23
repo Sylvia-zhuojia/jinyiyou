@@ -1,0 +1,20 @@
+.ws-stage{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:8px;background:#f8ebc9;color:#143e35;container-type:size;text-align:center;overflow:auto}
+.ws-stage header{width:min(96%,740px);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ws-stage h2{font:normal 32px/1.1 var(--brush);color:#a13621;margin:0}
+.ws-stage output{font-weight:700;font-size:19px}
+.ws-stage canvas{width:min(98%,94cqh,865px);aspect-ratio:1.4;display:block;height:auto;touch-action:none;cursor:grab;background:#d7a46d;border:3px solid #6f3e29;box-shadow:0 0 0 1px #ffe3a1,0 3px 12px #6f3e2930}
+.ws-stage canvas:active{cursor:grabbing}
+.ws-footer{width:min(96%,715px);display:grid;gap:6px;justify-items:center}
+.ws-footer p{margin:0;min-height:23px;font-size:15px;font-weight:600}
+.ws-footer small{font-size:13px;color:#755338}
+.ws-stage button{border:1px solid #996740;background:#fffbec;border-radius:5px;font-size:16px;min-height:44px;min-width:47px;padding:7px 13px}
+.ws-stage button[aria-pressed=true]{background:#176654;color:#fff5cd}
+.ws-stage .ws-tools{display:flex;gap:8px;justify-content:center}
+@media(orientation:landscape) and (max-height:550px){
+  .ws-stage{display:grid;grid-template-columns:1fr 35%;grid-template-rows:auto 1fr;align-content:center}
+  .ws-stage canvas{width:min(100%,127cqh);grid-column:1;grid-row:1/3;justify-self:center}
+  .ws-stage h2{font-size:22px}
+  .ws-stage header,.ws-footer{grid-column:2}
+  .ws-stage .ws-tools{gap:3px}
+  .ws-stage button{min-width:38px;padding:5px}
+}

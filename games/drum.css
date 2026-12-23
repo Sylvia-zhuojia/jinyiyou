@@ -1,0 +1,66 @@
+.ci.drum{background:radial-gradient(ellipse at 50% 45%,#ffefbf,#edd8ad 62%,#d6aa80)}
+.drum .ci-stage{inset:4px 0 201px}
+.drum .ci-note{margin:6px auto 10px;font-size:14px;line-height:1.5}
+.drum .ci-tools{flex-direction:row}
+.jg-pads,.jg-staff{display:flex;margin:auto;width:min(92%,490px);align-items:center;justify-content:center;gap:8px;pointer-events:auto}
+.jg-pads{margin-bottom:15px}
+.jg-pads button{flex:1;position:relative;color:#391c0c;background:#fff9e9;border:1px solid #ba7a443c;box-shadow:0 3px 0 #a37955;min-height:48px;gap:6px;padding-inline:9px}
+.jg-pads button.is-hit{background:#a33c24;color:#fff5d3;box-shadow:0 0 0 2px #f5b148;transform:translateY(2px)}
+.jg-pads button i{display:block;width:14px;height:14px;background:#b93422;border-radius:50%;box-sizing:border-box}
+.jg-pads button:nth-child(2) i{background:none;border:3px solid #b96325}
+.jg-pads button:nth-child(3) i{border-radius:0;transform:skew(-25deg);background:repeating-linear-gradient(90deg,#3d7259 0 2px,transparent 2px 5px)}
+.jg-pads button:nth-child(4) i{background:#673a26;border-radius:2px}
+.jg-pads button:nth-child(5) i{background:none;border:3px solid #be8e2c;border-radius:0 50% 50% 50%;transform:rotate(45deg)}
+.jg-staff[hidden]{display:none}
+.jg-staff.jg-long span{flex-direction:column;justify-content:center;line-height:1.15;gap:2px}
+.jg-staff.jg-long small{font-size:10px}
+.jg-staff{max-width:424px;gap:0;pointer-events:none}
+.jg-staff span{flex:1;display:inline-flex;align-items:center;justify-content:space-evenly;color:#684226;font:700 16px/1.4 var(--serif);border-top:1px solid #62352242;border-bottom:1px solid #62352242;min-height:38px;position:relative}
+.jg-staff span:before,.jg-staff span:last-child:after{position:absolute;height:12px;width:1px;background:#62352260;left:0;content:''}
+.jg-staff span:last-child:after{left:auto;right:0}
+.jg-staff small{font:600 11px/1.4 system-ui}
+.jg-staff .jg-ok{color:#0d583c;background:#3d80641c}
+.jg-staff .jg-wrong{color:#912515;background:#aa372418}
+.jg-staff .jg-pulse{color:#fffbeb;background:#244d3f}
+.jg-staff.jg-eight{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));max-width:500px}
+.jg-staff.jg-eight span{font-size:14px;white-space:nowrap}
+.jg-staff.jg-eight small{font-size:10px;line-height:1.4}
+.jg-subdivision{grid-column:1/-1;display:grid;grid-template-columns:repeat(16,1fr);margin-top:3px;background:#fdf7d3b5}
+.jg-subdivision i{font:600 13px/22px system-ui;text-align:center;color:#91502d;border-left:1px solid #70462221}
+.jg-subdivision i:nth-child(2n+1){border-left-color:#70462266}
+.jg-subdivision i:nth-child(9){border-left:2px solid #632914}
+.jg-subdivision i.sound{background:#32524618;color:#193d31}
+.jg-subdivision i.now{background:#a33720;color:#fff5da}
+.jg-staff:has(.jg-subdivision){display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.jg-staff.jg-eight:has(.jg-subdivision){grid-template-columns:repeat(8,minmax(0,1fr))}
+.jg-subdivision{grid-template-columns:repeat(var(--slots,16),1fr)}
+.drum:has(.jg-subdivision) .ci-stage{bottom:232px}
+.jg-eight span.jg-ok small,.jg-eight span.jg-wrong small{font-size:10px}
+.jg-pads button.is-hit i{border-color:#ffe499}
+@container(max-width:860px){
+  .drum .ci-stage{inset:62px 0 203px}
+  .jg-pads{gap:5px}
+  .jg-pads button{padding:0 5px;font-size:13px;gap:4px}
+  .jg-pads button i{width:11px;height:11px}
+  .jg-staff span{font-size:14px}
+  .drum .ci-note{font-size:13px}
+}
+@container(max-height:570px) and (max-width:600px){
+  .drum .ci-stage{inset:60px 0 177px}
+  .jg-pads{margin-bottom:10px}
+  .jg-pads button{min-height:41px}
+  .drum .ci-note{margin:4px auto 7px}
+  .jg-staff span{min-height:30px}
+  .drum:has(.jg-subdivision) .ci-stage{bottom:208px}
+  .jg-staff.jg-eight span{font-size:13px}
+  .jg-staff.jg-eight small{font-size:10px}
+}
+@container(max-height:500px) and (min-width:601px){
+  .drum .ci-stage{inset:48px 48% 5px 0}
+  .drum:has(.jg-subdivision) .ci-stage{bottom:5px}
+  .drum .ci-dock{inset:60px 4px 0 auto;width:49%;display:flex;flex-direction:column;justify-content:center;align-items:center}
+  .jg-pads,.jg-staff{width:99%;margin:0 auto}
+  .jg-pads{gap:3px;margin-bottom:10px}
+  .jg-pads button{padding:0 4px}
+  .jg-pads button i{display:none}
+}

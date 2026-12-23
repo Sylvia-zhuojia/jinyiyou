@@ -1,0 +1,11 @@
+@import './first-stage.css';
+.fs-game.tp-game .fs-meter{gap:9px;font-variant-numeric:tabular-nums}
+.tp-game .fs-meter progress{appearance:none;border:0;background:#af84384a;width:100px;height:8px;border-radius:6px;overflow:hidden;color:#a23725}
+.tp-game progress::-webkit-progress-bar{background:transparent}
+.tp-game progress::-webkit-progress-value{background:#aa3520;transition:width .18s}
+.fs-game.tp-game[data-id=tiger] canvas{cursor:crosshair}
+.fs-game.tp-game[data-id=lantern]{background:radial-gradient(ellipse at center,#325f6b,#0a2533 87%);color:#fff0cf}
+.fs-game.tp-game[data-id=lantern] :is(small,output,.fs-meter){color:#ffd990}
+.tp-game[data-id=lantern] progress::-webkit-progress-value{background:#ffca66}
+.tp-game footer{color:#163d38}
+@container(max-width:560px){.fs-game.tp-game .fs-meter{flex-direction:column;gap:2px}.tp-game .fs-meter progress{width:69px}}

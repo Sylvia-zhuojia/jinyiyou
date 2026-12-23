@@ -1,0 +1,53 @@
+.gl-paper {
+  width:100%;height:100%;background:#104941;display:grid;
+  grid-template-rows:minmax(0,1fr) auto;user-select:none;position:relative;
+}
+.gl-paper [hidden]{display:none!important}
+.gl-desk{position:relative;overflow:hidden}
+.gl-desk canvas{display:block;width:100%;height:100%;touch-action:none}
+.gl-msg {
+  position:absolute;top:6px;left:50%;transform:translateX(-50%);
+  width:max-content;max-width:100%;color:#f9edc6;background:#10433c;
+  padding:5px 13px;font:700 15px/1.4 var(--serif);
+  border-block:1px solid #d7bd83;pointer-events:none;white-space:nowrap
+}
+.gl-tools,.gl-mode>div,.gl-edit {
+  display:flex;align-items:center;justify-content:center;gap:4px;
+}
+.gl-tools {
+  gap:32px;background:var(--paper);color:var(--ink);
+  padding:11px 8px calc(11px + env(safe-area-inset-bottom));
+}
+.gl-paper button {
+  color:inherit;display:inline-flex;align-items:center;justify-content:center;
+  cursor:pointer;white-space:nowrap;gap:7px;min-width:43px;height:44px;
+  background:transparent;border:1px solid transparent;padding:0 11px;line-height:1;
+  font-size:15px;border-radius:4px
+}
+.gl-paper button:hover:not(:disabled){background:#cbb48036}
+.gl-paper button:disabled{cursor:default;opacity:.36}
+.gl-edit button[aria-pressed=true],.gl-carve button[aria-pressed=true]{background:#145247;color:#fff1d8}
+.gl-edit button[aria-pressed=true]:hover:not(:disabled),.gl-carve button[aria-pressed=true]:hover:not(:disabled){background:#246559}
+.gl-tools button[data-op=next] {color:#ffefd6;background:var(--red);padding-inline:17px}
+.gl-tools button[data-op=next]:hover:not(:disabled){background:#942910}
+.gl-dye button{padding:3px 4px}
+.gl-dye button span {
+  width:31px;height:31px;border-radius:50%;background:var(--pigment);
+  box-shadow:inset 2px 2px 4px #49220d3b,inset 0 -3px 5px #fff4c03a;
+}
+.gl-dye button[aria-pressed=true] span {outline:2px solid var(--ink);outline-offset:3px}
+.gl-dye strong {margin-inline:9px;font:700 15px var(--serif)}
+@media (max-width:750px) and (min-height:480px) {
+  .gl-tools{flex-direction:column;gap:1px;padding:3px 2px calc(5px + env(safe-area-inset-bottom))}
+  .gl-tools button{padding:0 8px;min-width:40px;font-size:14px}
+  .gl-tools button[data-op=next]{padding-inline:8px}
+  .gl-tools .gl-edit{gap:2px}
+}
+@media (max-height:479px) {
+  .gl-tools{gap:4px;padding-block:3px}
+  .gl-tools button{min-width:34px;height:38px;padding:0 4px;font-size:13px}
+  .gl-tools button[data-op=next]{padding-inline:8px}
+  .gl-dye button span{width:23px;height:23px}
+  .gl-dye strong{display:none}
+  .gl-msg{font-size:13px;top:3px}
+}

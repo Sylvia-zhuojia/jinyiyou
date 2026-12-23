@@ -1,0 +1,58 @@
+.dg-board.musical{--h:44px;position:relative;min-height:142px;justify-content:center}
+.musical .dg-actions button{touch-action:none;-webkit-touch-callout:none}
+.dg .musical button{transition:transform .13s}
+.dg .dg-actions canvas{width:40px;height:40px;pointer-events:none}
+.dg .musical .dg-actions button:has(canvas){padding-block:3px}
+.dg-memory .mu-play.dg-art{touch-action:none;cursor:grab}
+.dg-memory .mu-play.dg-art:active{cursor:grabbing}
+.dg-memory .mu-play:before,.dg-memory .mu-play:after{display:none}
+.mu-gesture{display:grid;place-items:center;position:absolute;top:55%;left:50%;width:44px;height:44px;translate:-50% -50%;border:2px solid #b55222;border-radius:50%;color:var(--deep);background:#fff4cf70;font:bold 26px/1 sans-serif;pointer-events:none}
+.mu-play[data-gesture="1"] .mu-gesture{top:50%}
+.mu-play[data-gesture="2"] .mu-gesture{top:74%;left:43%}
+.dg .dg-board[data-music=puju]{min-height:64px}
+@container (max-width:760px) and (min-height:481px){
+  .dg.dg-memory button.dg-art.mu-play{width:clamp(158px,calc(100cqh - 326px),340px)}
+}
+@container (max-width:430px){
+  .dg .musical .dg-actions button:has(canvas){gap:3px;padding-inline:2px}
+  .dg .dg-actions canvas{width:30px;height:30px}
+}
+.musical .dg-actions button[aria-pressed=true],.musical .due,.musical button.due{color:#fffdf0;background:var(--deep);border-color:var(--deep)}
+.mu-line,.mu-chord{display:flex;align-items:center;justify-content:center;gap:6px}
+.mu-line span{flex:1;display:grid;place-items:center;border-top:1px solid #8c704f6e;border-bottom:1px solid #8c704f6e;height:var(--h);font:700 17px var(--serif)}
+.musical .caught{background:#2d73562b;color:var(--deep);box-shadow:inset 0 -3px var(--deep)}
+.mu-breath{height:8px;background:#936e4926;overflow:hidden;border-radius:4px}
+.mu-breath i{display:block;height:100%;width:0}
+.mu-chord{height:52px}
+.mu-chord i{display:flex;align-items:center;flex:1;justify-content:center;gap:9px;font:700 16px var(--serif);opacity:.45}
+.mu-chord em{display:block;height:32px;width:16px;background:#ad754e3b;border:solid #956128;border-width:2px 0}
+.mu-chord i.needed{opacity:1}
+.mu-chord i.needed em{background:#ecb75e;box-shadow:0 0 0 3px #ce87462b}
+.mu-chord i.selected em{background:var(--deep)}
+.mu-chord i:nth-child(2) em{height:41px}
+.mu-chord i:nth-child(3) em{height:50px}
+.mu-curve{position:relative;height:clamp(134px,22cqh,213px);touch-action:none;background:repeating-linear-gradient(transparent 0 19%,#98692e41 19% 20%,transparent 20% 30%)}
+.mu-curve svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.mu-curve polyline{fill:none;stroke:#b88748;stroke-width:3px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.dg .mu-curve button{width:44px;min-height:44px;position:absolute;translate:-50% -50%;padding:0;touch-action:none;border-radius:50%}
+.dg .mu-curve button.due{box-shadow:0 0 0 5px #3e7d5f3d;background:var(--deep);color:white}
+.mu-approach{position:relative;height:var(--h);background:linear-gradient(90deg,#a2753c20 48%,#16644e 48% 80%,#a2753c20 80%);display:grid;align-items:center}
+.mu-approach b{position:absolute;width:32%;left:48%;text-align:center;color:#fff6c6;font:700 20px var(--serif)}
+.mu-approach i{position:absolute;width:5px;inset-block:-4px;left:var(--x,0%);background:#b64524;outline:1px solid #fff9d7}
+.mu-response{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:6px;text-align:center;font:700 17px var(--serif)}
+.mu-response span{line-height:2;background:#d4aa6b38}
+.dg .mu-response button{padding:0;height:var(--h);min-height:36px}
+.dg .mu-response .ringing{color:#fff;background:var(--main)}
+@container (max-height:620px){
+  .dg-board.musical{--h:36px;min-height:125px;gap:6px}
+  .dg .musical .dg-controls button,.dg .musical .dg-actions button{min-height:38px;padding:6px 10px;font-size:14px}
+  .mu-chord{height:39px;transform:scale(.79)}
+  .mu-response span{line-height:1.55}
+  .mu-line span{font-size:15px}
+  .dg-memory:has(.musical) button.dg-art{width:clamp(78px,calc(100cqh - 446px),150px)}
+}
+@container (max-height:480px){
+  .dg-memory:has(.musical) button.dg-art{width:min(87%,44cqh)}
+  .dg-board.musical{--h:32px;gap:4px;min-height:99px}
+  .dg .musical .dg-controls button,.dg .musical .dg-actions button{min-height:32px}
+}

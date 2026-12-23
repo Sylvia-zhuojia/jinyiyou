@@ -1,0 +1,13 @@
+.jy-nav .jy-tool.jy-motion[aria-pressed=true],.jy-nav .jy-tool.jy-motion[aria-pressed=true]:hover{background:#ffdc84;color:#15372f;box-shadow:inset 0 0 0 2px #fff5c4}
+.jy-motion-message{position:absolute;top:calc(100% + 5px);z-index:40;left:50%;transform:translateX(-50%);background:#173935ef;color:#fff5de;padding:7px 12px;border-radius:5px;font-size:14px;white-space:nowrap;pointer-events:none}
+.jy-sensing{z-index:10}
+@media(max-width:580px){
+.jy-nav.jy-sensing{display:grid;grid-template-columns:auto minmax(0,1fr) auto}
+.jy-nav.jy-sensing h1{position:static;transform:none;text-align:center;white-space:normal;font-size:19px;line-height:1.05}
+.jy-nav.jy-sensing .jy-tool{min-width:36px;padding:0 3px}
+}
+@media(max-width:385px){
+.jy-nav.jy-sensing h1,.jy-nav.jy-sensing h1.long-title{font-size:16px}
+.jy-nav.jy-sensing .jy-tool{min-width:33px;padding:0 2px}
+.jy-nav.jy-sensing [data-ui=lesson]{font-size:0;gap:0}
+}

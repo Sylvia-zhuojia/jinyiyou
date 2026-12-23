@@ -1,0 +1,80 @@
+.gly-home{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;background:#f9faf4;color:#163f42;--stroke:#20625829;--glow:#21605a}
+.gly-home header,.gly-switch,.gly-switch nav,.gly-tools,.gly-home footer,.gly-symbol,.gly-switch a{display:flex;align-items:center;justify-content:center}
+.gly-home header,.gly-home footer{margin:0 4%;padding:12px 0;justify-content:space-between;gap:8px}
+.gly-home h1{font:normal 46px/1 var(--brush);margin:0}
+.gly-home .jy-tool b{color:var(--glow);font-variant-numeric:tabular-nums}
+.gly-switch{position:absolute;left:50%;transform:translateX(-50%);gap:24px}
+.gly-switch nav{border-bottom:1px solid var(--stroke)}
+.gly-switch a{height:42px;min-width:64px;font:700 16px var(--serif);border-bottom:3px solid transparent;color:#547b74}
+.gly-switch a[aria-current]{border-color:var(--glow);color:var(--glow)}
+.gly-stage{display:grid;place-items:center;container-type:size;position:relative}
+.gly-symbol{--u:min(8.79cqw,9.26cqh,126px);gap:calc(var(--u)*.54)}
+.twin .gly-symbol{--u:min(6.58cqw,10.8cqh,136px)}
+.piece{width:calc(var(--u)*7);height:calc(var(--u)*9);position:relative}
+.piece.jin{width:calc(var(--u)*11);height:calc(var(--u)*10.3)}
+.piece.xi{height:calc(var(--u)*8)}
+.piece>svg{position:absolute;width:100%;height:100%;overflow:visible;fill:none;stroke:#d8e7dc;stroke-width:.94;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.treasure{width:var(--u);height:var(--u);position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--y)*var(--u));display:grid;place-items:center;outline-offset:0;user-select:none;-webkit-touch-callout:none}
+.treasure img{width:119%;height:119%;object-fit:contain;display:block;position:absolute;transition:transform .24s;pointer-events:none}
+.clay .treasure img{filter:drop-shadow(0 3px 2px #29433913)}
+.treasure i{position:absolute;bottom:0;right:0;background:#fff9df;color:#916111;padding:0 2px;font-size:12px;line-height:1.05;font-style:normal}
+@media(hover:hover){.treasure:hover img,.treasure:focus-visible img{transform:scale(1.17) translateY(-3px)}}
+.treasure:active img{transform:scale(.89)}
+.gly-pages,.gly-pages button,.gly-caption,.treasure .soon{display:flex;align-items:center;justify-content:center}
+.gly-pages{gap:12px;text-align:center;padding:5px 0 12px}
+.gly-pages button{height:44px;width:44px;border:1px solid var(--stroke);border-radius:50%}
+.gly-pages button:hover{background:#e4ede6}
+.gly-pages>div{width:min(290px,65vw)}
+.gly-pages small{font-size:13px;font-variant-numeric:tabular-nums;color:#526e65}
+.gly-caption{font:700 15px var(--serif);color:var(--glow);height:25px;gap:4px}
+.treasure{padding:0}
+.treasure .soon{scale:.82;transform-origin:bottom right;color:#496359;background:#fffef3;border-radius:50%;padding:1px;box-shadow:0 1px 3px #23423220}
+.future-note{text-align:center}
+.future-note img{max-height:140px;max-width:52%;margin:14px auto}
+.future-note strong{display:block;font:700 19px var(--serif);margin-bottom:6px}
+.future-note p{text-align:left}
+.future-note .coming{font:700 16px var(--serif);color:#1c615d;padding:12px 0 0;margin:15px 0 0;border-top:1px solid #b1874c55}
+.scope{display:flex;gap:12px;margin:10px 0;align-items:center}
+.scope button{min-height:36px;font-size:15px}
+.scope button[aria-pressed=true]{color:#156355;font-weight:700;border-bottom:2px solid}
+.scope small{margin-left:auto}
+.art-entry[data-ui=future]{width:100%;color:inherit}
+.art-entry[data-ui=future] small{opacity:.87}
+.gly-home footer{border-top:1px solid var(--stroke);padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.gly-home footer .jy-tool{font-family:var(--serif);font-size:16px}
+.gly-home a:hover,.gly-home button:hover{color:#0b7778}
+@container (max-aspect-ratio: 1/1){.twin .gly-symbol{flex-direction:column;--u:min(13.6cqw,5.53cqh)}}
+@media(max-width:780px){
+.gly-home header{flex-wrap:wrap;gap:4px;padding:9px 0 5px}
+.gly-home h1{font-size:37px}
+.gly-switch{gap:32px}
+.gly-switch a{font-size:15px;min-width:58px}
+.gly-home footer .jy-tool,.gly-tools .jy-tool{font-size:14px;padding:0 3px;gap:6px}
+.gly-tools .jy-tool b{font-size:13px}
+.gly-caption{font-size:13px;line-height:1.2}
+.gly-pages{padding:5px 0;gap:6px}
+.gly-home footer{padding-top:5px;padding-bottom:max(5px,env(safe-area-inset-bottom))}
+}
+@media(max-width:565px) and (min-height:501px){
+.gly-switch{position:static;transform:none;width:100%;order:3}
+.gly-switch a{min-width:84px}
+}
+@media(max-height:500px){
+.gly-home header{padding:0 0 2px;flex-wrap:nowrap}
+.gly-home h1{font-size:28px}
+.gly-switch{width:auto;gap:8px;order:0}
+.gly-switch a{min-width:42px;font-size:14px}
+.gly-home footer,.gly-caption{padding:0;min-height:0}
+.gly-pages{padding:0;position:absolute;top:50%;left:1%;right:1%;justify-content:space-between;pointer-events:none}
+.twin .gly-symbol{--u:min(5.3cqw,10.8cqh)}
+.gly-pages button{pointer-events:auto;background:#fff}
+.gly-pages>div{display:none}
+.gly-tools .jy-tool span{display:none}
+}
+@media(prefers-reduced-motion:reduce){.treasure img{transition:none}}
+
+.treasure{overflow:visible}
+.treasure img{max-width:none;max-height:none}
+.treasure i{z-index:1;pointer-events:none}
+.treasure:hover,.treasure:focus-visible{z-index:2}
+@media(hover:hover){.treasure:hover img{filter:drop-shadow(0 5px 6px #20130342)}}

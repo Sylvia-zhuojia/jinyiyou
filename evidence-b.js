@@ -1,0 +1,69 @@
+export const evidenceB={
+  bloom:{
+    url:'https://www.ihchina.cn/project_details/12408.html',
+    source:'中国非遗网《左权开花调》',
+    detail:'左权人唱的“花”也可以是日用物件，像“油灯灯开花一点明”“玻璃开花里外明”。上下两句常常互相呼应，旋律偶尔会大幅跳进。'
+  },
+  lion:{
+    url:'https://www.ihchina.cn/project_details/12867.html',
+    source:'中国非遗网《狮舞（天塔狮舞）》',
+    detail:'襄汾天塔狮舞在高台上表演，讲究起落与空中造型。狮子的眼、舌和尾都能活动，还能从口中吐出条幅。'
+  },
+  parasol:{
+    url:'https://www.ihchina.cn/project_details/12819.html',
+    source:'中国非遗网《秧歌（临县伞头秧歌）》',
+    detail:'临县秧歌队由伞头带领。“架鼓子”里，男角打鼓，女角拉花耍扇，丑角扮演“扇风”穿插逗趣。'
+  },
+  iron:{
+    url:'https://www.ihchina.cn/project_details/14321.html',
+    source:'中国非遗网《阳城生铁冶铸技艺》',
+    detail:'阳城的犁镜用铁范浇铸，铁范就是铸造用的模具。一副铁范能用上千次，铸出的犁镜坚固耐用。'
+  },
+  dough:{
+    url:'https://www.ihchina.cn/project_details/14093.html',
+    source:'中国非遗网《面花（定襄面塑）》',
+    detail:'定襄面塑也叫定襄面花，是能吃的民间塑作。面花可以装点节日、馈赠亲友，还能捏出戏曲人物和十二生肖。'
+  },
+  fenjiu:{
+    // 原料与制曲分工另见 Microorganisms 2020, 8(9), 1281，https://pmc.ncbi.nlm.nih.gov/articles/PMC7564364/
+    url:'https://www.ihchina.cn/project_details/14367.html',
+    source:'中国非遗网《杏花村汾酒酿制技艺》',
+    detail:'山西汾阳市杏花村的传统汾酒酿制用到高粱、大麦、豌豆和水。制曲、发酵、蒸馏等环节都离不开酿造者的经验。'
+  },
+  liuli:{
+    url:'https://www.ihchina.cn/project_details/14444.html',
+    source:'中国非遗网《琉璃烧制技艺》',
+    detail:'山西介休是建筑琉璃的重要产地之一。成型的泥坯晾干后先入窑烧胎，叫“素烧”，再施釉入窑，叫“彩烧”。'
+  },
+  print:{
+    url:'https://www.ihchina.cn/project_details/14156.html',
+    source:'中国非遗网《木版年画（平阳木版年画）》',
+    detail:'木版年画用传统木版水印法印制。临汾一带的平阳木版年画有门画、中堂画、窗画等，造型夸张，色彩明快。'
+  },
+  suona:{
+    url:'https://www.ihchina.cn/project_details/12505.html',
+    source:'中国非遗网《唢呐艺术（晋北鼓吹）》',
+    detail:'阳高县申报的晋北鼓吹以唢呐主奏，笙等乐器参与合奏，鼓、锣、镲烘托气氛。唢呐有吐音、滑音和循环换气等技巧。'
+  },
+  cymbals:{
+    url:'https://www.ihchina.cn/project_details/12507.html',
+    source:'中国非遗网《唢呐艺术（上党八音会）》',
+    detail:'长子县一带的上党八音会讲究吹打配合，鼓、锣、镲都在乐队中。文吹常演民间小调和戏曲唱段，武吹擅长展示带有杂技因素的绝活。'
+  },
+  embroidery:{
+    url:'https://www.ihchina.cn/project_details/14182.html',
+    source:'中国非遗网《民间绣活（高平绣活）》',
+    detail:'高平绣活分丝线绣和布贴绣。打籽绣属于丝线绣，布贴绣则把裁衣余下的彩布剪出形状，堆贴在底布上，再沿边锁缝。'
+  },
+  lantern:{
+    // 区级名录信息另见央广网《太原“花灯艺术之乡”用非遗技艺添年味儿》，https://www.cnr.cn/sx/jdt/20250123/t20250123_527049691.shtml
+    url:'https://special.sxrb.com/content/202602/26/c108945.html',
+    source:'山西日报《好看 好玩 好创意 花灯照横渠 产业焕新生》',
+    detail:'横渠花灯于 2023 年入选太原市尖草坪区非遗名录。早年的花灯用竹篾作骨、宣纸作面，今天当地也有钢架配绸布的灯组。'
+  },
+  power:{
+    url:'https://www.ihchina.cn/project_details/12565.html',
+    source:'中国非遗网《晋南威风锣鼓》',
+    detail:'晋南威风锣鼓由锣、鼓、铙、镲四种乐器合奏。当地有挎鼓和架子鼓两种表演形式，前者由鼓手挎着圆形大鼓敲打。'
+  }
+}
