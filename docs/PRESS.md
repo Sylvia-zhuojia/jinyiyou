@@ -1,6 +1,6 @@
 # 晋艺游 · 网页版宣传素材
 
-[在线试玩](https://sylvia-zhuojia.github.io/jinyiyou/) · [下载宣传素材包](https://github.com/Sylvia-zhuojia/jinyiyou/releases/download/v1.0.2/JinYiYou-Web-Press.zip) · [返回项目首页](../README.md)
+[在线试玩](https://sylvia-zhuojia.github.io/jinyiyou/) · [下载宣传素材包](https://github.com/Sylvia-zhuojia/jinyiyou/releases/latest/download/JinYiYou-Web-Press.zip) · [返回项目首页](../README.md)
 
 ## 这一页山西，等你来盖章
 
@@ -10,7 +10,11 @@
 |:---:|:---|
 | [<img src="media/poster.jpg" width="360" alt="晋艺游竖版宣传海报，底部二维码可进入网页版">](media/poster.jpg) | [海报原图 · 1086 × 1448](media/poster.jpg)<br><br>[横幅 · 1774 × 887](media/jinyiyou.jpg)<br><br>[链接预览图 · 1280 × 640](media/share.jpg)<br><br>[瓷偶拼晋头像 · 640 × 640](media/portrait.png)<br><br>[网页版二维码](media/play.png)<br><br>[盖章回放 · 动图](media/stamp.webp) |
 
-海报底部二维码直达网页版。配图时请保留白边。横幅、海报和瓷偶为游戏宣传美术，使用了生成式图像工具。下方截图与动图录自网页版。
+海报底部二维码直达网页版。配图时请保留二维码四周的空白。横幅、海报和瓷偶为游戏宣传美术，使用了生成式图像工具。下方截图与动图录自网页版。
+
+## 配色
+
+沿用游戏首页的瓷白底 `#F9FAF4`，标题用墨青 `#163F42`，辅助文字用青绿 `#21605A`，细线与远山用浅青 `#D8E7DC`。
 
 ## 可以直接分享的文案
 

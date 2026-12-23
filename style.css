@@ -1,6 +1,6 @@
 :root{--ink:#163d38;--paper:#fff5dc;--red:#ae3928;--serif:"Noto Serif SC","Songti SC",serif;--brush:"Ma Shan Zheng",KaiTi,serif;--nav:62px;color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",sans-serif}
 *{box-sizing:border-box}
-body{margin:0;background:#193e39}
+body{margin:0;background:#f9faf4}
 .jy-search{display:block;width:100%;padding:11px 13px;margin-top:10px;border:1px solid #b3996e;border-radius:4px;background:#fffbef;color:#183d37;font:inherit}
 #app,.world{height:100dvh;overflow:hidden;position:relative}
 button,a{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
